@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  askflow:
+    build: .
+    ports:
+      - "3000:80"
+    container_name: askflow-app
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production 
